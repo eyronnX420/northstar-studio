@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d12" />
+  <title>Christmas.exe — lyric session</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="stage" id="stage">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">⌘</span><span>northstar<span class="brand-muted">.studio</span></span></div>
+      <div class="session"><span class="live-dot"></span> LIVE SESSION <span class="session-divider">/</span> <span id="sessionState">STANDBY</span></div>
+      <div class="top-right"><span class="top-chip">JS</span><span class="top-chip">UTF-8</span><span class="avatar">A</span></div>
+    </header>
+
+    <section class="workspace">
+      <aside class="activity-rail">
+        <div class="rail-icon active" title="Explorer">▤</div>
+        <div class="rail-icon" title="Search">⌕</div>
+        <div class="rail-icon" title="Source control">⑂</div>
+        <div class="rail-spacer"></div>
+        <div class="rail-icon" title="Settings">⚙</div>
+      </aside>
+
+      <section class="editor-shell">
+        <div class="windowbar"><div class="window-dots"><i></i><i></i><i></i></div><div class="window-title">christmas — lyric-session</div><div class="window-actions"><span>⌁</span><span>⋯</span></div></div>
+        <div class="tabbar"><div class="tab active"><span class="js-icon">JS</span> christmas.js <span class="tab-close">×</span></div><div class="tab"><span class="json-icon">{ }</span> lyrics.json</div><div class="tab-spacer"></div><span class="tab-meta">working tree <b>●</b></span></div>
+        <div class="crumbs"><span>src</span><span>›</span><b>christmas.js</b><span class="crumb-end">JavaScript</span></div>
+        <div class="code-area" id="codeArea">
+          <div class="code-gutter" id="gutter"></div>
+          <div class="code-content" id="codeContent" aria-label="Animated code editor"></div>
+          <div class="minimap"><div class="mini-lines" id="miniLines"></div><div class="mini-viewport"></div></div>
+        </div>
+        <div class="terminal">
+          <div class="terminal-tabs"><span class="terminal-tab selected">PROBLEMS <b>0</b></span><span class="terminal-tab">OUTPUT</span><span class="terminal-tab">DEBUG CONSOLE</span><span class="terminal-tab">TERMINAL</span><span class="terminal-expand">⌃</span></div>
+          <div class="terminal-body"><span class="prompt">➜</span><span class="terminal-path"> ~/projects/christmas</span><span class="terminal-command"> node christmas.js</span><span class="terminal-caret">▋</span><span class="terminal-status" id="terminalStatus">waiting for audio input...</span></div>
+        </div>
+        <footer class="statusbar"><span>⌁ main</span><span>◉ 0 errors</span><span class="status-spacer"></span><span id="lineStatus">Ln 1, Col 1</span><span>Spaces: 2</span><span>UTF-8</span><span>JavaScript</span></footer>
+      </section>
+    </section>
+
+    <section class="player-panel">
+      <div class="track-info"><div class="cover"><span>✳</span></div><div><div class="track-title">Christmas</div><div class="track-subtitle">lyric session <span>·</span> audio visualization</div></div></div>
+      <div class="player-center"><div class="player-controls"><button class="icon-btn" id="restartBtn" title="Restart">↺</button><button class="play-btn" id="playBtn" title="Play">▶</button><button class="icon-btn" id="muteBtn" title="Mute">◖</button></div><div class="timeline"><span id="currentTime">0:00</span><input id="seekBar" type="range" min="0" max="33.89" step="0.01" value="0"><span id="duration">0:34</span></div></div>
+      <div class="player-extra"><span class="audio-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="volumeLabel">100%</span><span class="quality">HQ</span></div>
+    </section>
+    <div class="bottom-note"><span class="note-dot"></span> WORD-SYNC ENGINE <span class="note-sep">·</span> <span id="syncReadout">53 TIMED WORDS</span><span class="bottom-spacer"></span> PRESS <kbd>SPACE</kbd> TO PLAY <span class="note-sep">·</span> <kbd>←</kbd> <kbd>→</kbd> TO SEEK</div>
+  </main>
+  <div class="start-overlay" id="startOverlay"><div class="overlay-card"><div class="overlay-icon">▶</div><div class="overlay-title">Ready when you are.</div><div class="overlay-copy">Start the session to sync the code animation with the track.</div><button id="startBtn">Start session <span>↗</span></button><div class="overlay-foot">AUDIO PLAYBACK REQUIRES YOUR INPUT</div></div></div>
+  <audio id="audio" preload="auto" src="assets/christmas.mp3"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
